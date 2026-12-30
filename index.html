@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ass 4</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* TODO 1: Body & Font Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* TODO 6: Container Shadow */
+        .cv-container {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: #1a1a2e;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* TODO 2: Header with Gradient */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        /* TODO 7: Circular Photo */
+        .cv-header figure {
+            margin: 0;
+        }
+
+        .cv-header figcaption,
+        .cv-section figcaption {
+            text-align: center;
+            color: #b0b0c0;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        .cv-photo {
+            display: block;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 0 20px rgba(76, 175, 80, 0.4);
+            object-fit: cover;
+            margin: 0 auto 15px;
+        }
+
+        .cv-name {
+            color: #ffffff;
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        .cv-title,
+        .cv-contact {
+            color: #b0b0c0;
+        }
+
+        .cv-section {
+            padding: 25px 30px;
+            border-top: 1px solid #2a2a40;
+        }
+
+        .cv-section-title {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+        }
+
+        /* TODO 3: Skills as Tags */
+        .skills-list {
+            padding: 0;
+        }
+
+        .skills-list li {
+            list-style: none;
+            display: inline-block;
+            background: #4caf50;
+            color: #0f0f1a;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-weight: 600;
+        }
+
+        .projects-list {
+            padding-left: 20px;
+        }
+
+        .projects-list li {
+            margin-bottom: 6px;
+        }
+
+        /* TODO 4: Styled Table */
+        .cv-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .cv-table th,
+        .cv-table td {
+            border: 1px solid #2a2a40;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .cv-table th {
+            background-color: #16213e;
+            color: #ffffff;
+        }
+
+        .cv-table tbody tr:nth-child(even) {
+            background-color: #22223a;
+        }
+
+        /* TODO 5: Link Styling */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+
+        <div class="cv-header">
+            <figure>
+                <img src="1.jpg" alt="Profile Photo" class="cv-photo">
+                <figcaption>Mahmoud Omar Yousef - Photo</figcaption>
+            </figure>
+            <h1 class="cv-name">Mahmoud Omar Yousef</h1>
+            <p class="cv-title">Intelligent Systems and Computer Engineering</p>
+            <p class="cv-contact">
+                Email: <a href="mailto:mahmoud.yousef@example.com">mahmoud.yousef@example.com</a> |
+                Phone: <a href="tel:+970590000000">+970 59 000 0000</a> |
+                <a href="https://github.com/Mahmoudyousef2004" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">About Me</h2>
+            <p>I am a computer engineering student learning HTML and web development. I enjoy building simple websites and improving my programming skills step by step.</p>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">Skills</h2>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+            </ul>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">Education</h2>
+            <table class="cv-table">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>University</th>
+                        <th>Degree</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026 - Present</td>
+                        <td>Al-Aqsa University</td>
+                        <td>Computer Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>2022 - 2025</td>
+                        <td>GTC</td>
+                        <td>Diploma</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">Contact</h2>
+            <ul class="projects-list">
+                <li><a href="mailto:mahmoud.yousef@example.com">Email Me</a></li>
+                <li><a href="tel:+970590000000">Call Me</a></li>
+                <li><a href="https://github.com/Mahmoudyousef2004" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
